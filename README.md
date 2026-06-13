@@ -51,6 +51,9 @@ Instagram: @Yshcorex
 GitHub: github.com/Yshcorex
 
 Engineered with precision by Yash Kumar // [@yshcorex]
+
+---
+
 ## 🚀 How to Run / Customize Locally
 
 1. **Clone the terminal matrix:**
